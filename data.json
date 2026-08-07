@@ -1,0 +1,217 @@
+{
+  "columns": [
+    {
+      "id": "provinsi",
+      "label": "Provinsi",
+      "type": "category"
+    },
+    {
+      "id": "februari_2026",
+      "label": "Februari 2026",
+      "type": "number"
+    },
+    {
+      "id": "mei_2026",
+      "label": "Mei 2026",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "provinsi": "ACEH",
+      "februari_2026": 5.88,
+      "mei_2026": 5.89
+    },
+    {
+      "provinsi": "SUMATERA UTARA",
+      "februari_2026": 5.01,
+      "mei_2026": 5.03
+    },
+    {
+      "provinsi": "SUMATERA BARAT",
+      "februari_2026": 5.51,
+      "mei_2026": 5.53
+    },
+    {
+      "provinsi": "RIAU",
+      "februari_2026": 4.09,
+      "mei_2026": 4.09
+    },
+    {
+      "provinsi": "JAMBI",
+      "februari_2026": 3.99,
+      "mei_2026": 4.1
+    },
+    {
+      "provinsi": "SUMATERA SELATAN",
+      "februari_2026": 3.59,
+      "mei_2026": 3.6
+    },
+    {
+      "provinsi": "BENGKULU",
+      "februari_2026": 3.23,
+      "mei_2026": 3.2
+    },
+    {
+      "provinsi": "LAMPUNG",
+      "februari_2026": 3.95,
+      "mei_2026": 3.97
+    },
+    {
+      "provinsi": "KEP. BANGKA BELITUNG",
+      "februari_2026": 4.15,
+      "mei_2026": 4.21
+    },
+    {
+      "provinsi": "KEP. RIAU",
+      "februari_2026": 6.87,
+      "mei_2026": 6.45
+    },
+    {
+      "provinsi": "DKI JAKARTA",
+      "februari_2026": 6.03,
+      "mei_2026": 5.79
+    },
+    {
+      "provinsi": "JAWA BARAT",
+      "februari_2026": 6.64,
+      "mei_2026": 6.61
+    },
+    {
+      "provinsi": "JAWA TENGAH",
+      "februari_2026": 4.24,
+      "mei_2026": 4.3
+    },
+    {
+      "provinsi": "DI YOGYAKARTA",
+      "februari_2026": 3.05,
+      "mei_2026": 3.11
+    },
+    {
+      "provinsi": "JAWA TIMUR",
+      "februari_2026": 3.55,
+      "mei_2026": 3.42
+    },
+    {
+      "provinsi": "BANTEN",
+      "februari_2026": 6.59,
+      "mei_2026": 6.48
+    },
+    {
+      "provinsi": "BALI",
+      "februari_2026": 1.59,
+      "mei_2026": 1.52
+    },
+    {
+      "provinsi": "NUSA TENGGARA BARAT",
+      "februari_2026": 2.99,
+      "mei_2026": 2.98
+    },
+    {
+      "provinsi": "NUSA TENGGARA TIMUR",
+      "februari_2026": 3.16,
+      "mei_2026": 3.26
+    },
+    {
+      "provinsi": "KALIMANTAN BARAT",
+      "februari_2026": 4.57,
+      "mei_2026": 4.46
+    },
+    {
+      "provinsi": "KALIMANTAN TENGAH",
+      "februari_2026": 3.44,
+      "mei_2026": 3.59
+    },
+    {
+      "provinsi": "KALIMANTAN SELATAN",
+      "februari_2026": 3.8,
+      "mei_2026": 3.81
+    },
+    {
+      "provinsi": "KALIMANTAN TIMUR",
+      "februari_2026": 5.27,
+      "mei_2026": 5.24
+    },
+    {
+      "provinsi": "KALIMANTAN UTARA",
+      "februari_2026": 3.9,
+      "mei_2026": 3.9
+    },
+    {
+      "provinsi": "SULAWESI UTARA",
+      "februari_2026": 5.75,
+      "mei_2026": 5.85
+    },
+    {
+      "provinsi": "SULAWESI TENGAH",
+      "februari_2026": 2.95,
+      "mei_2026": 2.97
+    },
+    {
+      "provinsi": "SULAWESI SELATAN",
+      "februari_2026": 4.95,
+      "mei_2026": 4.66
+    },
+    {
+      "provinsi": "SULAWESI TENGGARA",
+      "februari_2026": 3.25,
+      "mei_2026": 3.47
+    },
+    {
+      "provinsi": "GORONTALO",
+      "februari_2026": 3.17,
+      "mei_2026": 3.35
+    },
+    {
+      "provinsi": "SULAWESI BARAT",
+      "februari_2026": 2.93,
+      "mei_2026": 2.89
+    },
+    {
+      "provinsi": "MALUKU",
+      "februari_2026": 5.8,
+      "mei_2026": 5.75
+    },
+    {
+      "provinsi": "MALUKU UTARA",
+      "februari_2026": 4.46,
+      "mei_2026": 4.4
+    },
+    {
+      "provinsi": "PAPUA BARAT",
+      "februari_2026": 4.1,
+      "mei_2026": 4.19
+    },
+    {
+      "provinsi": "PAPUA BARAT DAYA",
+      "februari_2026": 6.41,
+      "mei_2026": 6.38
+    },
+    {
+      "provinsi": "PAPUA",
+      "februari_2026": 7.02,
+      "mei_2026": 7.08
+    },
+    {
+      "provinsi": "PAPUA SELATAN",
+      "februari_2026": 5.25,
+      "mei_2026": 5.29
+    },
+    {
+      "provinsi": "PAPUA TENGAH",
+      "februari_2026": 3.83,
+      "mei_2026": 3.81
+    },
+    {
+      "provinsi": "PAPUA PEGUNUNGAN",
+      "februari_2026": 1.7,
+      "mei_2026": 1.86
+    },
+    {
+      "provinsi": "INDONESIA",
+      "februari_2026": 4.68,
+      "mei_2026": 4.65
+    }
+  ],
+  "warnings": []
+}

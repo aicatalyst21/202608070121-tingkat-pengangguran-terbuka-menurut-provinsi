@@ -1,2 +1,6 @@
-# 202608070121-tingkat-pengangguran-terbuka-menurut-provinsi
-Publikasi Dataviz: Tingkat Pengangguran Terbuka Menurut Provinsi
+# Tingkat Pengangguran Terbuka Menurut Provinsi
+
+Publikasi uji yang dibuat oleh Dataviz.
+
+- Data: `data.json`
+- Spesifikasi: `spec.json`

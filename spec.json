@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "title": "Tingkat Pengangguran Terbuka Menurut Provinsi",
+    "language": "id",
+    "keyword": "KETENAGAKERJAAN ",
+    "subtitle": "Grafik ini menampilkan tingkat pengangguran terbuka menurut provinsi di Indonesia pada Februari dan Mei 2026.",
+    "source": {
+      "name": "BPS",
+      "url": "https://www.bps.go.id/id/statistics-table/2/MjU2MiMy/tingkat-pengangguran-terbuka-menurut-provinsi--triwulanan---persen-.html"
+    },
+    "footnote": "Grafik: Kompas/Haris Firdaus "
+  },
+  "specification": {
+    "chartType": "bar",
+    "categoryField": "provinsi",
+    "valueFields": [
+      "februari_2026",
+      "mei_2026"
+    ],
+    "interaction": {
+      "tooltip": true,
+      "legendFilter": true,
+      "clickPopup": true,
+      "zoom": false
+    },
+    "colorPalette": "dataviz",
+    "accessibility": {
+      "summary": "Bar berdasarkan data yang dipilih pengguna."
+    },
+    "reason": "Dipilih secara manual oleh pengguna.",
+    "height": "auto",
+    "sortOrder": "descending",
+    "showValueLabels": false
+  }
+}
